@@ -1,0 +1,140 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+.biri{
+    display: flex;
+    background-color: #9DA1AA;
+    height: 90px;
+    gap: 530px;
+}
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+
+ul a {
+    color: white;
+    transition: 300ms;
+    padding: 10px 20px;
+}
+ul a:hover{
+    color:blue;
+    border-bottom: 2px solid blue;
+
+}
+.img1{
+  margin-left: 70px;
+}
+h1{
+    text-align: center;
+    color: black;
+    margin-top: 30px;
+}
+.birinchi img{
+    width: 200px;
+    height: 200px;
+    
+}
+.birinchi{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 30px;
+    justify-content: space-evenly;
+    
+}
+.ikkinchi{
+    display: flex;
+    justify-content: center;
+}
+.birinchi h2{
+    text-align: center;
+
+}
+.koki{
+    color: blue;
+    margin-top: 6px;
+}
+.q{
+    width: 280px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 20px;
+      box-shadow: 0px 5px 4px 1px rgba(0, 0, 0, 0.5);
+      
+}
+.q:hover{
+transition: 0.5s;
+          box-shadow: 0px 10px 30px 5px rgba(0, 0, 0, 0.5);
+
+}
+.aaa a {
+    color: white;
+}
+.ikkinchi img{
+    width: 200px;
+    height: 200px;
+}
+.ikkinchi h2{
+    text-align: center;
+}
+.ikkinchi{
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+button{
+   text-align: center;
+   border: none;
+   border-radius: 7px;
+   width: 90px;
+   height: 25px;
+   color: white;
+   margin-top: 7px;
+   margin-bottom: 13px;
+   background-color: blueviolet;
+}
+footer{
+    height: 30px;
+    background-color: white;
+}
+
+.h1{
+    width: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+border-bottom: 2px solid blue;
+padding-bottom: 8px;
+position: relative;
+margin: 20px auto;
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+

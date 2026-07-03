@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+.biri {
+    display: flex;
+    background-color: #9DA1AA;
+    height: 90px;
+    gap: 530px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+
+ul a {
+    color: white;
+    transition: 300ms;
+    padding: 10px 20px;
+}
+ul a:hover{
+    color:blue;
+    border-bottom: 2px solid blue;
+
+}
+
+.img1 {
+    margin-left: 70px;
+}
+
+.sec {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 50px;
+    gap: 0;
+}
+
+.bola2 img {
+    width: 500px;
+    margin-right: 320px;
+    height: 330px;
+    margin-top: 20px;
+}
+
+.bola1 h1 {
+    margin-right: 300px;
+    font-size: 50px;
+    margin-bottom: 18px;
+}
+
+.bola1 {
+    margin-left: 100px;
+}
+
+.bola1 h3 {
+    margin-bottom: 18px;
+}
+
+.bola1 button {
+    color: white;
+    background-color: blueviolet;
+    border: none;
+    border-radius: 10px;
+    width: 100px;
+    height: 30px;
+}
+
+.kok {
+    width: 50px;
+    height: 20px;
+    color: blue;
+    display: flex;
+    justify-content: center;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    justify-content: space-evenly;
+    gap: 70px;
+    margin: 60px 0px;
+
+
+}
+.bttt a{  
+     color: white;
+}
+.h1 {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.main img {
+    width: 200px;
+    height: 200px;
+}
+
+.main h2 {
+    text-align: center;
+
+}
+
+.koki {
+    color: #007BFF;
+    margin-top: 6px;
+}
+
+.q {
+    box-shadow: 0px 5px 10px 1px rgba(0, 0, 0, 1) ;
+    margin-bottom: 17px;
+    padding: 5px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+.name {
+    font-size: 16px;
+    font-weight: 700;
+    color: blue;
+    transition: 400ms ease-in-out;
+ 
+}
+
+
+footer {
+    display: flex;
+    justify-content: center;
+    background-color: #9DA1AA;
+    justify-content: space-around;
+    color: white;
+    margin-top: 50px;
+}
+
+footer img {
+    width: 140px;
+    height: 70px;
+}
+
+footer h3 {
+    margin-top: 20px;
+}
+
+.h1 {
+    width: 320px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 2px solid blue;
+    padding-bottom: 8px;
+    position: relative;
+    margin: 20px auto;
+}
+.q:hover{
+transition: 0.5s;
+          box-shadow: 0px 10px 30px 5px rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body{
+   background-color: white;
+}
+.biri {
+    display: flex;
+    background-color: #9DA1AA;
+    height: 90px;
+    gap: 530px;
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+
+}
+
+ul a {
+    color: white;
+    transition: 300ms;
+    padding: 10px 20px;
+}
+ul a:hover{
+    color:blue;
+    border-bottom: 2px solid blue;
+
+}
+
+.img1 {
+    margin-left: 70px;
+}
+.h1{
+    margin-top: 10px;
+    margin-left: 480px;
+
+    box-shadow: white;
+    margin-bottom: 3px;
+}
+
+h4{
+    color: blue;
+    margin-left: 480px;
+}
+.div1{
+
+}
+.div2{
+    color: rgb(0, 0, 254);
+    font-size: 14px;
+}
+.asd{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+.div1 img{
+    width: 500px;
+    margin-right: 60px;
+}
+.ft{
+    display: flex;
+   justify-content: center;
+  gap: 185px;
+  margin-left: 220px;
+}
+.dv{
+    background-color: blue;
+    color: white;
+    border-radius: 20px;
+    width: 320px;
+    height: 70px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+.dv h3{
+    margin-top: 10px;
+}
+.dvok{
+    border: 3px solid blue;
+    border-radius: 20px;
+    width: 280px;
+    height: 70px;
+    color: black;
+    background-color: white;
+
+      box-shadow: 0px 5px 4px 1px rgba(0, 0, 254);
+}
+.dvok h3{
+    margin-left: 10px;
+}
+.dvok:hover{
+  transition: 0.5s;
+          box-shadow: 0px 10px 30px 5px rgba(0, 0, 254);
+    
+}
